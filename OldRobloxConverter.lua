@@ -16,13 +16,5 @@ local c = game.Players.LocalPlayer.Character or game.Players.LocalPlayer.Charact
 
 
 
-for _, v in ipairs(c:GetDescendants()) do
-	if v:IsA("Accessory") then
-		local handle = v:FindFirstChild("Handle")
-		if handle and handle:IsA("BasePart") then
-			handle.Material = Enum.Material.Foil
-		end
-	end
-end
 
 -- More Coming Soon! :)
